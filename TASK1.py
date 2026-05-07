@@ -156,3 +156,28 @@ accuracy = np.mean(Y_pred == Y_test)
 print("\nPredictions:", Y_pred)
 print("Actual:", Y_test)
 print("Test Accuracy:", accuracy)
+
+# Epoch 0, Loss: 0.6931
+# Epoch 100, Loss: 0.6370
+# Epoch 200, Loss: 0.6365
+# Epoch 300, Loss: 0.6365
+# Epoch 400, Loss: 0.6365
+# Epoch 500, Loss: 0.6365
+# Epoch 600, Loss: 0.6365
+# Epoch 700, Loss: 0.6365
+# Epoch 800, Loss: 0.6365
+# Epoch 900, Loss: 0.6365
+# Epoch 1000, Loss: 0.6365
+# Epoch 1100, Loss: 0.6365
+# Epoch 1200, Loss: 0.6365
+# Epoch 1300, Loss: 0.6365
+# Epoch 1400, Loss: 0.6365
+# Epoch 1500, Loss: 0.6365
+# Epoch 1600, Loss: 0.6365
+# Epoch 1700, Loss: 0.6365
+# Epoch 1800, Loss: 0.6365
+# Epoch 1900, Loss: 0.6365
+#
+# Predictions: [[1]]
+# Actual: [[0]]
+# Test Accuracy: 0.0
