@@ -48,3 +48,12 @@ features = ['Outlook', 'Temperature', 'Humidity', 'Wind']
 for feature in features:
     ig = information_gain(df, feature)
     print(f"{feature}: {ig:.4f}")
+
+ # Total
+    # Entropy: 0.9402859586706311
+
+    # Information Gain for each feature:
+    # Outlook: 0.2467
+    # Temperature: 0.0292
+    # Humidity: 0.1518
+    # Wind: 0.0481
